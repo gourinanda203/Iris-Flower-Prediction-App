@@ -21,10 +21,15 @@ Users can input flower measurements and instantly get the predicted species.
 . Built using Python and scikit-learn
 
 >TECHNOLOGIES USED
+
 .Python 3.x
+
 .Streamlit
+
 .scikit-learn
+
 .NumPy
+
 .Pickle
 
 >PROJECT STRUCTURE
