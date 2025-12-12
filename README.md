@@ -1,9 +1,11 @@
 # Iris-Flower-Prediction-App
 
 >IRIS FLOWER PREDICTION APP
+
   A simple and interactive Machine Learning web application built using Streamlit. The app predicts the species of an Iris flower based on four measurable features: sepal length, sepal width, petal length, and petal width.
 
 >OVERVIEW
+
   This project demonstrates how to integrate a trained ML model with a real-time web interface using Streamlit.
 The model is trained on the classic Iris dataset and saved using Pickle (model.pkl and scaler.pkl).
 Users can input flower measurements and instantly get the predicted species.
@@ -33,6 +35,7 @@ Users can input flower measurements and instantly get the predicted species.
 .Pickle
 
 >PROJECT STRUCTURE
+
 ├── app.py
 
 ├── model.pkl
