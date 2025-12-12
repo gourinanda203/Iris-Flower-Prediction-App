@@ -34,14 +34,19 @@ Users can input flower measurements and instantly get the predicted species.
 
 >PROJECT STRUCTURE
 ├── app.py
+
 ├── model.pkl
+
 ├── scaler.pkl
+
 └── README.md
 
 >Model Information
+
 The model is trained on the Iris dataset using standard preprocessing and classification techniques.
 You can replace or retrain the model anytime and update model.pkl and scaler.pkl.
 
 > LICENSE
+
 This project is released under the MIT License.
 
